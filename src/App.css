@@ -36,3 +36,55 @@
     transform: rotate(360deg);
   }
 }
+
+
+/* Общие стили для светлой/тёмной темы */
+.light {
+  background: #f9f9f9;
+  color: #000;
+  min-height: 100vh;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #222;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+h1 {
+  text-align: center;
+}
+
+.block {
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049;
+}
